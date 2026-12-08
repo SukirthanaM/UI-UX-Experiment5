@@ -12,7 +12,6 @@ To identify user pain points in different UX project scenarios, write clear prob
 6. Design simple and user-friendly mobile screens using Figma.
 7. Evaluate the design based on user requirements.
 
-## Output:
 **UX Experiment: Health Appointment Booking App**
 
 ## **1. Identifying and Writing Problem Statements**
@@ -98,7 +97,7 @@ BUSINESSMAN
 | **Behaviors**   | Uses smartphones for basic online activities, prefers simple applications, and checks doctor details before booking.            |
 | **Pain Points** | Difficulty understanding complicated app interfaces, unclear doctor information, and difficulty managing appointment schedules. |
 | **Motivation**  | Wants a simple, reliable, and convenient way to book doctor appointments.                                                       |
-
+## Output:
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3e0ebbdd-387d-40d3-8dc0-a1419338ba94" />
 <img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/9a121a51-56bc-4efd-b302-e0aaee5a1883" />
 
